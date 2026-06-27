@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+fathom-report.json
+fathom-report.html
+fathom_dashboard.html
+*.html.tmp
